@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مساعد التطبيقات الذكي</string>
+    <string name="accessibility_service_label">قارئ شاشة مساعد التطبيقات</string>
+    <string name="accessibility_service_description">يسمح للتطبيق بقراءة نصوص وعناصر الشاشة في التطبيق الذي تختاره لإرسالها للذكاء الاصطناعي كي يسألك ويساعدك خطوة بخطوة.</string>
+</resources>
